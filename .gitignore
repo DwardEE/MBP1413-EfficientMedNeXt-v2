@@ -1,0 +1,16 @@
+*
+
+!/.gitignore
+!/README.md
+
+!/notebooks/
+notebooks/*
+!notebooks/brats2020_preprocessing.ipynb
+!notebooks/nnunetv2_mednextv1_3d_region_segmentation.ipynb
+!notebooks/mednextv2_3d_region_segmentation.ipynb
+!notebooks/efficientmednext3d_region_segmentation.ipynb
+!notebooks/nnunetv2_efficientmednext_mednextv2_hybrid_3d_region_segmentation.ipynb
+
+!/saved_best_checkpoints/
+!saved_best_checkpoints/*.pt
+!saved_best_checkpoints/*.pth
